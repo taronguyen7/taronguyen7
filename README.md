@@ -13,7 +13,7 @@ Marketing and data analytics candidate focused on turning raw campaign, sales, a
 
 Evaluated **8,000 qualified leads** across marketing channels using MySQL and a 4-page Power BI dashboard to pinpoint which acquisition sources drive seller conversion and delivered sales value. Found **paid search led in conversion rate (12.30%, 195 deals)** while **organic search led in volume and revenue (271 closed deals; 204,509.79 in attributed delivered sales)**, compared to **social media at 5.56% conversion** (below the 10.53% overall average)—and flagged **14.49% missing attribution data** (1,159 leads) as a key tracking gap.
 
-**Tools:** MySQL, Power BI
+**Tools:** MySQL, Power BI 
 
 #### [Google Merchandise Store Analysis](https://github.com/taronguyen7/Google-Merchandise-Looker-Analysis)
 
