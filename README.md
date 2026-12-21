@@ -46,3 +46,5 @@ Built an interactive Superstore Excel dashboard revealing that **Technology drov
 #### [MLB Pitcher Performance Analysis](https://github.com/taronguyen7/MLB-Pitcher-Performance-Analysis)
 
 Modeled Early, Middle, and Late game effectiveness across **6 MLB starting pitchers** using SQL and Power BI. Found fastball velocity stayed relatively stable, while late-game outcomes diverged sharply. For example, **Paul Skenes improved from .210 to .094 BAA**, whereas **Tarik Skubal rose from .168 to .239 BAA**, highlighting individual fatigue patterns over one-size-fits-all pitch counts.
+
+**Tools:** SQL, Power BI
