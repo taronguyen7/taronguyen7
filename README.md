@@ -4,6 +4,9 @@ I'm interested in data and marketing analytics, and I've been building projects 
 
 I'm continuing to build my analytical skills and explore how data can be used to better understand marketing and consumer behavior.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taronguyen/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:taronguyen7@gmail.com)
+
 ## Featured Projects
 
 ### Data Analytics
